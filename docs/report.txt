@@ -1,0 +1,57 @@
+YC KOMPANIYALARI: SOHALAR BO'YICHA (jami 5265 ta, Active/Acquired/Public)
+Eslatma: sohalar kalit so'zlar bo'yicha aniqlangan, bitta kompaniya bir nechta sohaga kirishi mumkin,
+shuning uchun yig'indi jami sondan katta. Raqamlar taxminiy.
+
+Soha                                Soni      %
+-----------------------------------------------
+AI / LLM                            2255  42.8%
+B2B SaaS / avtomatlashtirish        1389  26.4%
+AI agentlar                         1091  20.7%
+Dasturchi vositalari / infra        1035  19.7%
+Fintech / to'lov                     976  18.5%
+Iste'molchi / ijtimoiy / media       819  15.6%
+Sog'liqni saqlash / bio              759  14.4%
+Robototexnika / hardware             612  11.6%
+E-commerce / marketplace             433   8.2%
+Marketing / sotuv                    431   8.2%
+Ta'lim                               395   7.5%
+HR / ishga olish                     377   7.2%
+Xavfsizlik                           376   7.1%
+Logistika / ta'minot                 334   6.3%
+Analitika / ma'lumotlar              308   5.8%
+Huquq / davlat / mudofaa             253   4.8%
+Iqlim / energiya                     234   4.4%
+Ko'chmas mulk / qurilish             217   4.1%
+Oziq-ovqat / agro                    183   3.5%
+Crypto / web3                        165   3.1%
+Sayohat / mehmonxona                 133   2.5%
+-----------------------------------------------
+Hech qaysi sohaga tushmagan          502   9.5%
+Bir nechta sohaga tushgan           3620  68.8%
+
+SOHALAR YILLAR BO'YICHA (kompaniyalar soni)
+
+Soha                                2015  2020  2023  2024  2025  2026
+----------------------------------------------------------------------
+JAMI kompaniya                       151   333   432   551   606   824
+AI / LLM                              19    80   251   368   428   569
+B2B SaaS / avtomatlashtirish          27    74   150   181   204   218
+AI agentlar                            5    25   100   168   237   363
+Dasturchi vositalari / infra          30    60    98   106   119   195
+Fintech / to'lov                      34    74    96    78    75   103
+Iste'molchi / ijtimoiy / media        36    46    54    78    73    88
+Sog'liqni saqlash / bio               24    54    59    87    70    95
+Robototexnika / hardware              13    19    28    55    84   186
+E-commerce / marketplace              21    33    27    32    28    37
+Marketing / sotuv                     10    24    38    47    53    47
+Ta'lim                                17    27    21    31    47    47
+HR / ishga olish                      15    24    28    32    36    51
+Xavfsizlik                            15    20    44    39    52    61
+Logistika / ta'minot                  10    23    18    31    32    44
+Analitika / ma'lumotlar                9    21    26    25    39    23
+Huquq / davlat / mudofaa               8    10    15    31    35    45
+Iqlim / energiya                      12    14    12    22    14    36
+Ko'chmas mulk / qurilish               7     9    14    21    20    35
+Oziq-ovqat / agro                     10    16     6     8    12    22
+Crypto / web3                          6     9    13     8    23    21
+Sayohat / mehmonxona                   5     6     8    13    15    17
